@@ -1,0 +1,8 @@
+.env
+.env.*
+secrets.yaml
+secrets.yml
+.venv
+.git
+logs
+**/__pycache__
